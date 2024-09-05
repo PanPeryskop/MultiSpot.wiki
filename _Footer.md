@@ -1,5 +1,10 @@
 # How To Use
 
+## Config Setup
+
+Follow instructions from `README.md` to get necessary information from **`Spotify Dashboard`**
+- Copy and paste information from **`Spotify Dashboard`** and click submit button.
+
 ## Random Queue
 
 Adds random tracks to your queue
