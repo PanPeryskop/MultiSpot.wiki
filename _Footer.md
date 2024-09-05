@@ -1,2 +1,43 @@
-### Nothing to see here yet...
-![](https://media2.giphy.com/media/kEij4kD2wkKXpNoQFD/200.gif?cid=82a1493bbokdb4dgok2ar9rt8qnkfizzaoj89f5a4usx33h6&ep=v1_gifs_search&rid=200.gif&ct=g)
+# How To Use
+
+## Random Queue
+
+Adds random tracks to your queue
+
+- You have to have active device on spotify
+- Use slider or enter number of random songs you'd like to add to queue.
+- Click submit button
+
+## Playlist Shuffler
+
+Shuffles playlist
+
+- Copy playlist url from spotify (if you use application left click on playlist, share playlist and copy url)
+- Paste playlist url in multispot
+- Click submit button
+
+## Track to Playlist
+
+Makes playlist based on one song
+
+- Copy track url from spotify (if you use application left click on track, share playlist and copy url)
+- Paste playlist url in multispot
+- Enter desired playist name
+
+## Magic Recommender
+
+Makes playlist based on songs you like the most
+
+- Use slider or enter number of random songs you'd like to add to queue.
+- Click submit button
+
+## Queue Setter
+
+Combines desired number of playlist and sets your queue
+
+- Use slider or enter number of random songs you'd like to add to queue.
+- Choose desired source of playlist. If you choose `from profile` you will see the list of out playists. If you choose `from url` you will have to enterl url manualy.
+
+## Random Actiity
+
+Click to see what happeness...
