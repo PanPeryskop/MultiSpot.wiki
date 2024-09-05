@@ -36,8 +36,8 @@ Makes playlist based on songs you like the most
 Combines desired number of playlist and sets your queue
 
 - Use slider or enter number of random songs you'd like to add to queue.
-- Choose desired source of playlist. If you choose `from profile` you will see the list of out playists. If you choose `from url` you will have to enterl url manualy.
+- Choose desired source of playlist. If you choose `from profile` you will see the list of out playlists. If you choose `from url` you will have to enter url manually.
 
-## Random Actiity
+## Random Activity
 
-Click to see what happeness...
+Click to see what will happen...
